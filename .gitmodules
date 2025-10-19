@@ -1,0 +1,6 @@
+[submodule "refit_backend"]
+	path = refit_backend
+	url = https://github.com/Refit3355/refit_backend.git
+[submodule "refit_frontend"]
+	path = refit_frontend
+	url = https://github.com/Refit3355/refit_frontend.git
